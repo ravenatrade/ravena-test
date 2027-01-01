@@ -1,0 +1,15 @@
+{
+  "schema": "ravena.parameters.v1",
+  "study": "sweep-return-to-value",
+  "coin": "SOL",
+  "timeframe": "5m",
+  "settings": {
+    "days": 180
+  },
+  "as_of": 1798792305,
+  "candles": 51840,
+  "first": 1783240200,
+  "last": 1798791900,
+  "source": "Binance futures",
+  "data_sha256": "ebf0917be12e0bf8491bcfb8ba47fb71b1ddee747b6f31102c55205841c67d97"
+}

@@ -1,0 +1,19 @@
+name,value,note
+Returned to value,30%,23 sweeps in 14 weeks
+Without a sweep,25%,moments equally far above value
+Difference,'+6 points,plausible range: -9 to 21
+Usual time to the touch,10 min,middle case of those that returned
+
+How the first candle above the high closed,Days
+Above the high,41
+"Below the high, still above value",23
+Back inside value,2
+Below value,0
+Exactly at the high,1
+Opened above the high (gap),0
+The day already began above it,0
+The high was never reached,112
+
+Part of the period,Sweeps,Returned,Without a sweep
+Older 70% of the cases,16,38%,26%
+Newest 30%,7,14%,21%

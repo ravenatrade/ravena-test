@@ -1,0 +1,92 @@
+{
+  "schema": "ravena.results.v1",
+  "id": "1f27353b",
+  "answer": "No clear answer.",
+  "text": "Price came back in 30% of the sweeps and in 25% of ordinary moments equally far above value. A difference like this also appears by chance.",
+  "facts": [
+    [
+      "Returned to value",
+      "30%",
+      "23 sweeps in 14 weeks"
+    ],
+    [
+      "Without a sweep",
+      "25%",
+      "moments equally far above value"
+    ],
+    [
+      "Difference",
+      "+6 points",
+      "plausible range: -9 to 21"
+    ],
+    [
+      "Usual time to the touch",
+      "10 min",
+      "middle case of those that returned"
+    ]
+  ],
+  "tables": [
+    {
+      "cols": [
+        "How the first candle above the high closed",
+        "Days"
+      ],
+      "rows": [
+        [
+          "Above the high",
+          "41"
+        ],
+        [
+          "Below the high, still above value",
+          "23"
+        ],
+        [
+          "Back inside value",
+          "2"
+        ],
+        [
+          "Below value",
+          "0"
+        ],
+        [
+          "Exactly at the high",
+          "1"
+        ],
+        [
+          "Opened above the high (gap)",
+          "0"
+        ],
+        [
+          "The day already began above it",
+          "0"
+        ],
+        [
+          "The high was never reached",
+          "112"
+        ]
+      ]
+    },
+    {
+      "cols": [
+        "Part of the period",
+        "Sweeps",
+        "Returned",
+        "Without a sweep"
+      ],
+      "rows": [
+        [
+          "Older 70% of the cases",
+          "16",
+          "38%",
+          "26%"
+        ],
+        [
+          "Newest 30%",
+          "7",
+          "14%",
+          "21%"
+        ]
+      ]
+    }
+  ]
+}
