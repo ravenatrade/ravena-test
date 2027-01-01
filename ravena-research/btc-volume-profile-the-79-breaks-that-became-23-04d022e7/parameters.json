@@ -1,0 +1,15 @@
+{
+  "schema": "ravena.parameters.v1",
+  "study": "sweep-return-to-value",
+  "coin": "BTC",
+  "timeframe": "5m",
+  "settings": {
+    "days": 180
+  },
+  "as_of": 1798792290,
+  "candles": 51840,
+  "first": 1783240200,
+  "last": 1798791900,
+  "source": "Binance futures",
+  "data_sha256": "bea53d0e0bd238b3375b40c02ef4dff118ea3ad6e72c556811d4a6aadb85c1d4"
+}
