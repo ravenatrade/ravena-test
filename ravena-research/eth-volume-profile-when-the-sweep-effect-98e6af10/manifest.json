@@ -1,0 +1,14 @@
+{
+  "schema": "ravena.package.v1",
+  "id": "98e6af10",
+  "made_with": "RAVENA, https://ravena.trade",
+  "engine": "",
+  "sha256": {
+    "README.md": "2a8f6cb10a08c356e5b1f074ee48d33e3d7076b6ce87112941e121077bafe99d",
+    "methodology.md": "a43417f66f5f527a2ff75a5d05432d2c80a33cba58d582c3e02e2670b4f246fb",
+    "parameters.json": "2b35dc66d5e76e6556996513c0c6e094107867aebe685ccbe9b4e344ecf0f6be",
+    "results.json": "cb4348d66b5754f6acb0a902597464872cbbe907c4ce9ddfeaa3831da7dc411f",
+    "statistics.csv": "a9fe56c0ab4b5367d9dc0b9ba3a97b29024f1e36eda85e3bce18faf19fa16848",
+    "preview.png": "2924f50cdf674bf9dac6751f0694c8e83457431e19d9a7b61de990a6e5567201"
+  }
+}
