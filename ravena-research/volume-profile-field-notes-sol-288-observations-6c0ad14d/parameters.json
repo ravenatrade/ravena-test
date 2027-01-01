@@ -1,0 +1,16 @@
+{
+  "schema": "ravena.parameters.v1",
+  "market": "spot",
+  "symbol": "SOLUSDT",
+  "timeframe": "4h",
+  "candles": 1762,
+  "first": 1762776000,
+  "last": 1788134400,
+  "source": "exchange history",
+  "demo": false,
+  "data_sha256": "1fc3414aa2f95c2b0aa3fa55788bcf18a7f9015106e46a950b625b15d5cacc38",
+  "mode": "preview",
+  "inputs": {},
+  "rules": null,
+  "execution": null
+}
