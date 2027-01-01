@@ -1,0 +1,65 @@
+{
+  "file": "strategy.py",
+  "symbol": "SOLUSDT",
+  "market": "spot",
+  "timeframe": "4h",
+  "inputs": {
+    "RSI length": 14,
+    "Buy level": 30,
+    "Sell level": 60
+  },
+  "about": "RAVENA GitHub integration test - SOLUSDT 4h",
+  "research": {
+    "id": "e4318193",
+    "bars": 1762,
+    "start": 1762776000,
+    "end": 1788134400,
+    "mode": "rules",
+    "rules": {
+      "le": {
+        "enabled": true,
+        "op": "above",
+        "level": 0.5,
+        "left": "plot:0",
+        "right": "level"
+      },
+      "lx": {
+        "enabled": true,
+        "op": "above",
+        "level": 0.5,
+        "left": "plot:1",
+        "right": "level"
+      },
+      "se": {
+        "enabled": false,
+        "op": "crossDown",
+        "level": 70,
+        "left": "plot:0",
+        "right": "level"
+      },
+      "sx": {
+        "enabled": false,
+        "op": "crossUp",
+        "level": 30,
+        "left": "plot:0",
+        "right": "level"
+      }
+    },
+    "execution": {
+      "initial": 10000,
+      "size": 1,
+      "fee": 0.0004,
+      "slip": 0.0002,
+      "sl": 0,
+      "tp": 0,
+      "hold": 0,
+      "warmup": 43,
+      "forceClose": true
+    },
+    "stats": {
+      "net_pct": -22.10575375105789,
+      "max_drawdown_pct": -48.824688100041016,
+      "trades": 9
+    }
+  }
+}

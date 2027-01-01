@@ -1,0 +1,17 @@
+{
+  "schema": "ravena.results.v1",
+  "id": "e4318193",
+  "stats": {
+    "trades": 9,
+    "win_rate": 66.66666666666667,
+    "net_pct": -22.10575375105789,
+    "max_drawdown_pct": -48.824688100041016,
+    "profit_factor": 0.5949562286800689,
+    "buy_hold_pct": -39.43678707224334,
+    "avg_trade_pct": -1.551443563320558,
+    "fees": 61.54897807638211,
+    "ending_equity": 7789.424624894211,
+    "account": "limited"
+  },
+  "hold_pct": -39.43678707224334
+}

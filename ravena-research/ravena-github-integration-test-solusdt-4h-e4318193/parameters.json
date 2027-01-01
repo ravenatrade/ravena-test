@@ -1,0 +1,59 @@
+{
+  "schema": "ravena.parameters.v1",
+  "market": "spot",
+  "symbol": "SOLUSDT",
+  "timeframe": "4h",
+  "candles": 1762,
+  "first": 1762776000,
+  "last": 1788134400,
+  "source": "exchange history",
+  "demo": false,
+  "data_sha256": "1fc3414aa2f95c2b0aa3fa55788bcf18a7f9015106e46a950b625b15d5cacc38",
+  "mode": "rules",
+  "inputs": {
+    "RSI length": 14,
+    "Buy level": 30,
+    "Sell level": 60
+  },
+  "rules": {
+    "le": {
+      "enabled": true,
+      "op": "above",
+      "level": 0.5,
+      "left": "plot:0",
+      "right": "level"
+    },
+    "lx": {
+      "enabled": true,
+      "op": "above",
+      "level": 0.5,
+      "left": "plot:1",
+      "right": "level"
+    },
+    "se": {
+      "enabled": false,
+      "op": "crossDown",
+      "level": 70,
+      "left": "plot:0",
+      "right": "level"
+    },
+    "sx": {
+      "enabled": false,
+      "op": "crossUp",
+      "level": 30,
+      "left": "plot:0",
+      "right": "level"
+    }
+  },
+  "execution": {
+    "initial": 10000,
+    "size": 1,
+    "fee": 0.0004,
+    "slip": 0.0002,
+    "sl": 0,
+    "tp": 0,
+    "hold": 0,
+    "warmup": 43,
+    "forceClose": true
+  }
+}
