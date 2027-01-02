@@ -1,12 +1,12 @@
-# RAVENA GitHub integration test - SOLUSDT 4h
+# GitHub integration test - SOLUSDT 4h RSI example
 
-Research by **RAVENA QA**. Tested with [RAVENA](https://ravena.trade).
+Research by **RAVENA Research**. Tested with [RAVENA](https://ravena.trade).
 
 [![Open in RAVENA](https://ravena.trade/badge/open.svg)](https://ravena.trade/open/github/ravenatrade/ravena-test?file=ravena-research/ravena-github-integration-test-solusdt-4h-e4318193/strategy.py)
 
 ## Hypothesis
 
-Can Indicator Lab publish a Buy the dip test to the selected GitHub repository?
+Can Indicator Lab publish this example to ravena-test?
 
 ![Result](preview.png)
 
@@ -23,7 +23,7 @@ Can Indicator Lab publish a Buy the dip test to the selected GitHub repository?
 
 ## What I learned
 
-The Lab reported 9 closed trades and a profit factor of 0.59. This is a publishing test only.
+Technical test only. The Lab displayed 1,762 candles, 3 plots and 88 markers. No trading performance claim.
 
 ## Limits
 

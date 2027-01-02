@@ -2,15 +2,15 @@
   "schema": "ravena.package.v1",
   "id": "e4318193",
   "made_with": "RAVENA, https://ravena.trade",
-  "engine": "877aea794f",
+  "engine": "99e7e0787a",
   "sha256": {
-    "README.md": "5c4404f358f5ca242d54bc6a850a6aa34842e9569d9b074acbb4d216cc820016",
+    "README.md": "dfe4fe2e1d83fec4b859013a42b6655a24b78e849abafdc1833e037d4aba55aa",
     "strategy.py": "8abb4cf4605884cc49818e0b8e487714731403f00364c89040c35fdf68bc84f5",
-    "ravena.json": "b88907de23ef2280ed85b409c4119efdf3831fbfa988e898fbf0e4e05650426c",
+    "ravena.json": "23198039673333d1285af30bf392b77eb3cd309f16f623f6cfa2babffdbfd421",
     "parameters.json": "982b7e198d001ee9d8ede04938c448e2240d31463ab25c5eba68ca01796c30ba",
     "results.json": "d0949e9e7517004841539adcf608833679bdc630c8c91e5a186c54423c3a5b97",
     "methodology.md": "843755d851a51456f819b8529baac5a20728d4db1ca8a2f4c2c05700d86f50fc",
     "trades.csv": "2c43133ecdcf8f5d7373b568d0477725ec2fc698992ccdea6453df273f95ad54",
-    "preview.png": "583dc30b138c6ebfdf168d7c9950d869121dd5bf9af1838ad9a87323f683ef01"
+    "preview.png": "f0ca18ea657fd699ecbaf9532b029d68b9b47194d7deb607268a8b67fec5e3d8"
   }
 }
